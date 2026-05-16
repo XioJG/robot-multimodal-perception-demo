@@ -1,0 +1,11 @@
+mani_skill
+torch
+lerobot
+open3d
+opencv-python
+numpy
+matplotlib
+pyyaml
+imageio
+tqdm
+

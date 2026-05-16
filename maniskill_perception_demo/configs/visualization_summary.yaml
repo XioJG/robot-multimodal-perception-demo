@@ -1,0 +1,19 @@
+inputs:
+  rgb_image: "results/figures/rgb_frame.png"
+  depth_image: "results/figures/depth_frame.png"
+  workspace_npz: "results/pointclouds/base_camera_workspace_cropped.npz"
+  object_npz: "results/pointclouds/base_camera_cube_object.npz"
+  center_estimate_npz: "results/pointclouds/base_camera_cube_center_estimate.npz"
+  gt_comparison_csv: "results/logs/base_camera_cube_gt_comparison.csv"
+  pointcloud_summary: "results/logs/pointcloud_summary.txt"
+  workspace_summary: "results/logs/workspace_crop_summary.txt"
+  object_summary: "results/logs/object_extraction_summary.txt"
+  center_summary: "results/logs/object_center_estimation_summary.txt"
+  gt_summary: "results/logs/gt_pose_comparison_summary.txt"
+output:
+  figure_dir: "results/figures"
+  log_dir: "results/logs"
+  output_prefix: "perception_pipeline_summary"
+visualization:
+  max_workspace_points: 7000
+  max_object_points: 1000

@@ -1,0 +1,49 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Environments
+.env
+.venv/
+venv/
+env/
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Large or generated experiment artifacts
+sapien_offscreen.png
+maniskill_perception_demo/results/figures/*
+maniskill_perception_demo/results/pointclouds/*
+maniskill_perception_demo/results/videos/*
+maniskill_perception_demo/results/logs/*
+lerobot_data_demo/results/figures/*
+lerobot_data_demo/results/videos/*
+lerobot_data_demo/results/logs/*
+
+# Keep result directories in git
+!maniskill_perception_demo/results/figures/.gitkeep
+!maniskill_perception_demo/results/pointclouds/.gitkeep
+!maniskill_perception_demo/results/videos/.gitkeep
+!maniskill_perception_demo/results/logs/.gitkeep
+!lerobot_data_demo/results/figures/.gitkeep
+!lerobot_data_demo/results/videos/.gitkeep
+!lerobot_data_demo/results/logs/.gitkeep
+
+# Model/data cache
+*.pth
+*.pt
+*.ckpt
+*.safetensors
+*.parquet
+*.mp4
+*.avi
+*.mov

@@ -1,0 +1,14 @@
+name: robot-perception
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.12
+  - pip
+  - ffmpeg
+  - libuv
+  - pinocchio
+  - pip:
+      - -r requirements.txt
+variables:
+  KMP_DUPLICATE_LIB_OK: "TRUE"

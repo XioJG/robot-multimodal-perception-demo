@@ -1,0 +1,14 @@
+inputs:
+  dataset_config: "configs/dataset_config.yaml"
+batch:
+  context_frames: 4
+  action_horizon: 8
+  batch_size: 4
+  stride: 2
+normalization:
+  normalize_state: true
+  normalize_action: true
+output:
+  figure_dir: "results/figures"
+  log_dir: "results/logs"
+  output_prefix: "policy_batch_preview"

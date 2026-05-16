@@ -1,0 +1,11 @@
+object_pointcloud:
+  input_npz: "results/pointclouds/base_camera_cube_object.npz"
+  preferred_method: "aabb_center"
+estimation:
+  trimmed_percentile_low: 5.0
+  trimmed_percentile_high: 95.0
+output:
+  figure_dir: "results/figures"
+  log_dir: "results/logs"
+  pointcloud_dir: "results/pointclouds"
+  output_prefix: "base_camera_cube_center_estimate"

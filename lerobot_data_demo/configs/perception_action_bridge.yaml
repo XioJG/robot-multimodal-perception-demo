@@ -1,0 +1,11 @@
+inputs:
+  dataset_config: "configs/dataset_config.yaml"
+  grasping_json: "../maniskill_perception_demo/results/logs/perception_for_grasping.json"
+output:
+  figure_dir: "results/figures"
+  log_dir: "results/logs"
+  output_prefix: "perception_to_action_bridge"
+policy_example:
+  include_image: true
+  include_state: true
+  include_structured_perception: true

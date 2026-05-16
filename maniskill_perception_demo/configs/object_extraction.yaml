@@ -1,0 +1,19 @@
+object:
+  name: "cube"
+  camera: "base_camera"
+  crop_shape: "aabb"
+  half_extent_m: 0.035
+  radius_m: 0.045
+  use_color_hint: false
+  color_hint:
+    min_red: 0.45
+    red_over_green: 1.3
+    red_over_blue: 1.3
+pointcloud:
+  input_npz: "results/pointclouds/base_camera_workspace_cropped.npz"
+  output_prefix: "base_camera_cube_object"
+  voxel_size: 0.005
+output:
+  pointcloud_dir: "results/pointclouds"
+  figure_dir: "results/figures"
+  log_dir: "results/logs"

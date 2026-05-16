@@ -1,0 +1,17 @@
+env:
+  env_id: "PickCube-v1"
+  obs_mode: "rgbd"
+  control_mode: "pd_ee_delta_pose"
+  render_mode: "rgb_array"
+  render_backend: "sapien_cpu"
+  num_envs: 1
+  seed: 42
+camera:
+  save_rgb: true
+  save_depth: true
+  save_segmentation: true
+output:
+  figure_dir: "results/figures"
+  pointcloud_dir: "results/pointclouds"
+  log_dir: "results/logs"
+  video_dir: "results/videos"

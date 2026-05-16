@@ -1,0 +1,11 @@
+inputs:
+  maniskill_summary: "../maniskill_perception_demo/results/logs/perception_pipeline_summary.txt"
+  grasping_summary: "../maniskill_perception_demo/results/logs/perception_for_grasping.txt"
+  dataset_summary: "results/logs/dataset_inspection_summary.txt"
+  alignment_summary: "results/logs/trajectory_alignment_summary.txt"
+  bridge_summary: "results/logs/perception_action_bridge_summary.txt"
+  batch_summary: "results/logs/policy_batch_summary.txt"
+output:
+  figure_dir: "results/figures"
+  log_dir: "results/logs"
+  output_prefix: "final_project_summary"

@@ -1,0 +1,13 @@
+inputs:
+  center_estimate_npz: "results/pointclouds/base_camera_cube_center_estimate.npz"
+env:
+  config: "configs/pickcube_rgbd.yaml"
+planning:
+  preferred_method: "aabb_center"
+  approach_height_m: 0.08
+  max_delta_position_m: 0.05
+  grasp_distance_threshold_m: 0.04
+output:
+  figure_dir: "results/figures"
+  log_dir: "results/logs"
+  output_prefix: "perception_for_grasping"
